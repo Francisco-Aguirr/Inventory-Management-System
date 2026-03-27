@@ -1,0 +1,14 @@
+C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\bin\Debug\net10.0\InvetoryMS.exe
+C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\bin\Debug\net10.0\InvetoryMS.deps.json
+C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\bin\Debug\net10.0\InvetoryMS.runtimeconfig.json
+C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\bin\Debug\net10.0\InvetoryMS.dll
+C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\bin\Debug\net10.0\InvetoryMS.pdb
+C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\obj\Debug\net10.0\InvetoryMS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\obj\Debug\net10.0\InvetoryMS.AssemblyInfoInputs.cache
+C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\obj\Debug\net10.0\InvetoryMS.AssemblyInfo.cs
+C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\obj\Debug\net10.0\InvetoryMS.csproj.CoreCompileInputs.cache
+C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\obj\Debug\net10.0\InvetoryMS.dll
+C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\obj\Debug\net10.0\refint\InvetoryMS.dll
+C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\obj\Debug\net10.0\InvetoryMS.pdb
+C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\obj\Debug\net10.0\InvetoryMS.genruntimeconfig.cache
+C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\obj\Debug\net10.0\ref\InvetoryMS.dll

@@ -1,0 +1,68 @@
+[
+  {
+    "Name": "Iphone",
+    "Price": 78,
+    "Quantity": 6,
+    "Category": "tech",
+    "Supplier": {
+      "Name": "Apple",
+      "Contact": "64128954"
+    },
+    "Type": "Electronics"
+  },
+  {
+    "Name": "Orange",
+    "Price": 122,
+    "Quantity": 10,
+    "Category": "Fruit",
+    "Supplier": {
+      "Name": "Lamenca",
+      "Contact": "3214569"
+    },
+    "Type": "Groceries"
+  },
+  {
+    "Name": "CPU",
+    "Price": 125.3,
+    "Quantity": 2,
+    "Category": "tech",
+    "Supplier": {
+      "Name": "IBM",
+      "Contact": "556-3641"
+    },
+    "Type": "Electronics"
+  },
+  {
+    "Name": "Screen",
+    "Price": 1495,
+    "Quantity": 4,
+    "Category": "tech",
+    "Supplier": {
+      "Name": "scratch",
+      "Contact": "44578122"
+    },
+    "Type": "Electronics"
+  },
+  {
+    "Name": "chupachup",
+    "Price": 1.25,
+    "Quantity": 10,
+    "Category": "food",
+    "Supplier": {
+      "Name": "chupi",
+      "Contact": "45896123"
+    },
+    "Type": "Groceries"
+  },
+  {
+    "Name": "Mouse",
+    "Price": 5.25,
+    "Quantity": 5,
+    "Category": "tech",
+    "Supplier": {
+      "Name": "LogiTech",
+      "Contact": "serdf"
+    },
+    "Type": "Electronics"
+  }
+]
