@@ -6,7 +6,7 @@ This software is a console-based Inventory Management System developed in C#. It
 
 The purpose of this project was to deepen my understanding of C# syntax, object-oriented principles (encapsulation, inheritance, and polymorphism), and working with JSON for data storage. Additionally, I focused on improving input validation and handling potential runtime issues such as null references and data parsing.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video] https://youtu.be/7mtA95xK5Mg
 
 ---
 

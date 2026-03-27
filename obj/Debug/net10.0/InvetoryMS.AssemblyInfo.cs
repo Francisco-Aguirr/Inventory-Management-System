@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InvetoryMS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+adf27867762f8235707bc1ae88be80daf6f0c48c")]
 [assembly: System.Reflection.AssemblyProductAttribute("InvetoryMS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InvetoryMS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -12,3 +12,4 @@ C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\Invetor
 C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\obj\Debug\net10.0\InvetoryMS.pdb
 C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\obj\Debug\net10.0\InvetoryMS.genruntimeconfig.cache
 C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\obj\Debug\net10.0\ref\InvetoryMS.dll
+C:\Users\franu\Desktop\BYU\BYU-I\2026\block-2-2026\ppliedProgramming\IMS\InvetoryMS\obj\Debug\net10.0\InvetoryMS.sourcelink.json
